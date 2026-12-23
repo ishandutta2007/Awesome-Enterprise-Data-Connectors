@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Foundry Data Connection & Connectors](https://palantir.com)**  
-
-  Enterprise data ingestion suite featuring 200+ native connectors for SAP, JDBC databases, REST APIs, S3/cloud storage, and industrial IoT edge agents with automatic schema sync and lineage.
-
-
-
-- **[Fivetran](https://fivetran.com)**  
-
-  Fully managed, zero-maintenance automated ELT data movement platform offering 500+ pre-built connectors with automated schema migration, incremental syncs, and log-based CDC.
-
-
-
-- **[Airbyte Cloud](https://airbyte.com)**  
-
-  Managed cloud ELT platform built on the open-source Airbyte connector ecosystem featuring a no-code Connector Builder, AI-assisted API mapping, and automated warehouse loading.
-
-
-
-- **[Workato](https://workato.com)**  
-
-  Enterprise Integration Platform-as-a-Service (iPaaS) uniting 1,200+ SaaS, ERP, and database connectors with event-driven recipes, RBAC governance, and API management.
-
-
-
-- **[MuleSoft Anypoint Platform (Salesforce)](https://mulesoft.com)**  
-
-  Enterprise API-led connectivity and integration platform connecting legacy mainframes, SAP, Salesforce, databases, and cloud services via reusable Anypoint Connectors.
-
-
-
-- **[Boomi Enterprise Platform](https://boomi.com)**  
-
-  Cloud-native iPaaS and data integration suite featuring low-code visual pipelines, master data hub synchronization, EDI/B2B connectors, and hybrid runtime Atoms.
-
-
-
-- **[CData Sync & CData Drivers](https://cdata.com)**  
-
-  Enterprise connectivity suite providing standardized JDBC, ODBC, ADO.NET, and Python drivers alongside automated ELT replication across 270+ SaaS, NoSQL, and ERP sources.
-
-
-
-- **[Stitch (by Qlik / Talend)](https://stitchdata.com)**  
-
-  Cloud-first, developer-friendly ETL service built on the open-source Singer specification for rapidly replicating SaaS and database sources into cloud data warehouses.
-
-
-
-- **[Rivery (by Boomi)](https://rivery.io)**  
-
-  SaaS ELT and data orchestration platform combining pre-built API/database connectors, CDC replication, Python transformations, and reusable data pipeline kits.
-
-
-
-- **[Estuary Flow](https://estuary.dev)**  
-
-  Real-time DataOps and streaming ELT platform uniting sub-second log-based CDC, SaaS connectors, and lakehouse materializations backed by cloud storage.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Palantir Foundry Data Connection & Connectors](https://palantir.com)** | Enterprise data ingestion suite featuring 200+ native connectors for SAP, JDBC databases, REST APIs, S3/cloud storage, and industrial IoT edge agents with automatic schema sync and lineage. | Enterprise contracts typically start at ~$100,000+/yr (custom quote) | **Free Developer Tier:** $0 forever for prototyping; capped at ~50 Ontology object types, small team collaboration, and fixed compute/storage quotas |
+| **[Fivetran](https://fivetran.com)** | Fully managed, zero-maintenance automated ELT data movement platform offering 500+ pre-built connectors with automated schema migration, incremental syncs, and log-based CDC. | $5/mo minimum per connection (Standard plan averages ~$500/1M MAR) | **Free Plan:** $0 forever up to 500,000 Monthly Active Rows (MAR)/mo, 3,500 Activation MAR/mo, and 5,000 transformation model runs/mo |
+| **[Airbyte Cloud](https://airbyte.com)** | Managed cloud ELT platform built on the open-source Airbyte connector ecosystem featuring a no-code Connector Builder, AI-assisted API mapping, and automated warehouse loading. | $20/mo (Standard plan, includes 5 credits; $5 per additional credit) | **Free Trial:** 14-day free trial with ~400 trial credits (no credit card required); Airbyte Core (self-hosted) is $0 forever |
+| **[Workato](https://workato.com)** | Enterprise Integration Platform-as-a-Service (iPaaS) uniting 1,200+ SaaS, ERP, and database connectors with event-driven recipes, RBAC governance, and API management. | $75/mo (Self-Service Pro plan) | **Free Plan:** $0 forever with a one-time allocation of ~50,000 platform credits for recipe building and testing |
+| **[MuleSoft Anypoint Platform (Salesforce)](https://mulesoft.com)** | Enterprise API-led connectivity and integration platform connecting legacy mainframes, SAP, Salesforce, databases, and cloud services via reusable Anypoint Connectors. | $2,000/mo ($24,000/yr billed annually, Mule Credits model) | **Free Trial:** 30-day free trial with full access to core Anypoint Platform design and API tools (no credit card required) |
+| **[Boomi Enterprise Platform](https://boomi.com)** | Cloud-native iPaaS and data integration suite featuring low-code visual pipelines, master data hub synchronization, EDI/B2B connectors, and hybrid runtime Atoms. | $99/mo base fee + $0.05 per Boomi Message (Pay-As-You-Go) | **Free Trial:** 30-day free trial with full access to core integration, data mapping, and basic API management |
+| **[CData Sync & CData Drivers](https://cdata.com)** | Enterprise connectivity suite providing standardized JDBC, ODBC, ADO.NET, and Python drivers alongside automated ELT replication across 270+ SaaS, NoSQL, and ERP sources. | $7,999/yr (Standard license, up to 5 connections & 100M rows/mo) | **Free Trial:** 14-day free trial via direct download or AWS/Azure marketplace |
+| **[Stitch (by Qlik / Talend)](https://stitchdata.com)** | Cloud-first, developer-friendly ETL service built on the open-source Singer specification for rapidly replicating SaaS and database sources into cloud data warehouses. | $100/mo (Standard plan, starting at 5M replicated rows/mo) | **Free Trial:** 14-day free trial with unlimited data volume/rows and access to all plan integrations (no credit card required) |
+| **[Rivery (by Boomi)](https://rivery.io)** | SaaS ELT and data orchestration platform combining pre-built API/database connectors, CDC replication, Python transformations, and reusable data pipeline kits. | $0.90 per BDU credit (Pay-As-You-Go Base tier) | **Free Trial:** 14-day free trial or up to 1,000 free credits (~$1,200 value), whichever comes first |
+| **[Estuary Flow](https://estuary.dev)** | Real-time DataOps and streaming ELT platform uniting sub-second log-based CDC, SaaS connectors, and lakehouse materializations backed by cloud storage. | $100/mo per connector instance (first 6) + $0.50/GB moved | **Free Developer Plan:** $0 forever up to 10 GB/mo data movement and 2 connector instances (no credit card required) |
 
 
 
