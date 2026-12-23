@@ -5,6 +5,7 @@
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Data-Connectors/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Data-Connectors?style=flat-square&logo=github&color=gold" alt="GitHub Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Data-Connectors/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 # 🔌 Awesome Enterprise Data Connectors
@@ -127,6 +128,18 @@ The global **data integration, ELT/ETL connectors, and iPaaS market** is estimat
 ## 🤝 How to Contribute
 
 Contributions are welcome! Please open a Pull Request to add or update SaaS platforms, pricing details, or open-source data connector repositories. Keep descriptions factual, include official links, and follow the existing sorting order.
+
+## 💖 Support
+
+Thank you for exploring **Awesome Enterprise Data Connectors**! If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new connectors or updates
+- 📢 **Sharing** it with your data engineering and platform teams
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Data-Connectors&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Data-Connectors&type=date&legend=top-left)
 
 ## ⚠️ Disclaimer
 
