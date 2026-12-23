@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1e"/>
+      <stop offset="50%" stop-color="#111b36"/>
+      <stop offset="100%" stop-color="#091224"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Glowing Orbs (Background) -->
+  <circle cx="220" cy="150" r="140" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="150" r="160" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;910;980" dur="12s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Data Flow Paths (Background) -->
+  <g fill="none" stroke-width="2" opacity="0.45">
+    <path id="flow1" d="M 40 70 C 300 20, 900 120, 1160 65" stroke="#38bdf8" stroke-dasharray="6 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path id="flow2" d="M 40 235 C 340 275, 860 190, 1160 240" stroke="#a855f7" stroke-dasharray="6 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="3.6s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Animated Data Packets -->
+  <circle r="4" fill="#38bdf8">
+    <animateMotion dur="5s" repeatCount="indefinite">
+      <mpath href="#flow1"/>
+    </animateMotion>
+  </circle>
+  <circle r="4" fill="#c084fc">
+    <animateMotion dur="6s" repeatCount="indefinite">
+      <mpath href="#flow2"/>
+    </animateMotion>
+  </circle>
+
+  <!-- Foreground Title & Subtitle (Protected from overlap) -->
+  <g transform="translate(600, 150)" text-anchor="middle">
+    <rect x="-460" y="-75" width="920" height="150" rx="14" fill="#0a0f1e" fill-opacity="0.72" stroke="#334155" stroke-width="1"/>
+    <text y="-18" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="url(#accentGrad)" letter-spacing="0.5">
+      Awesome Enterprise Data Connectors
+    </text>
+    <text y="22" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#cbd5e1" letter-spacing="0.3">
+      ELT / ETL Pipelines • Change Data Capture (CDC) • Enterprise iPaaS • Industrial IoT • Arrow &amp; Singer
+    </text>
+    <text y="52" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94a3b8">
+      Curated Ecosystem of SaaS Platforms &amp; Open-Source Data Integration Projects
+    </text>
+  </g>
+</svg>
