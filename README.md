@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Data-Connectors/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Data-Connectors?style=flat-square&logo=github&color=gold" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Data-Connectors/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Data-Connectors?style=flat-square&logo=github&color=gold" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Data-Connectors/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -55,72 +55,72 @@ The global **data integration, ELT/ETL connectors, and iPaaS market** is estimat
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars (descending).*
+*Sorted by GitHub_Stars (descending).*
 
-- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Self-hostable workflow and API integration platform uniting 400+ pre-built SaaS/database nodes, webhook listeners, pagination helpers, and custom JavaScript/Python code steps.
 
-- **[Activepieces (`activepieces/activepieces`)](https://github.com/activepieces/activepieces)** [![GitHub stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
+- **[Activepieces (`activepieces/activepieces`)](https://github.com/activepieces/activepieces)** [![GitHub_Stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
   Open-source, TypeScript-first integration platform featuring an extensible npm-based "Pieces" connector framework for connecting SaaS APIs, databases, and webhooks.
 
-- **[Node-RED (`node-red/node-red`)](https://github.com/node-red/node-red)** [![GitHub stars](https://img.shields.io/github/stars/node-red/node-red?style=social&color=white)](https://github.com/node-red/node-red/stargazers)  
+- **[Node-RED (`node-red/node-red`)](https://github.com/node-red/node-red)** [![GitHub_Stars](https://img.shields.io/github/stars/node-red/node-red?style=social&color=white)](https://github.com/node-red/node-red/stargazers)  
   Popular open-source visual low-code wiring tool with thousands of community nodes for bridging REST webhooks, MQTT, Modbus, OPC-UA, and databases.
 
-- **[Airbyte (`airbytehq/airbyte`)](https://github.com/airbytehq/airbyte)** [![GitHub stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
+- **[Airbyte (`airbytehq/airbyte`)](https://github.com/airbytehq/airbyte)** [![GitHub_Stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
   Flagship open-source ELT data integration platform offering 350+ containerized connectors, a low-code YAML/UI Connector Builder, and CDK SDKs in Python and Java.
 
-- **[DataX (`alibaba/DataX`)](https://github.com/alibaba/DataX)** [![GitHub stars](https://img.shields.io/github/stars/alibaba/DataX?style=social&color=white)](https://github.com/alibaba/DataX/stargazers)  
+- **[DataX (`alibaba/DataX`)](https://github.com/alibaba/DataX)** [![GitHub_Stars](https://img.shields.io/github/stars/alibaba/DataX?style=social&color=white)](https://github.com/alibaba/DataX/stargazers)  
   Mature open-source offline heterogeneous data synchronization framework supporting high-throughput parallel transfers across RDBMS, Hive, HBase, and HDFS.
 
-- **[Trino (`trinodb/trino`)](https://github.com/trinodb/trino)** [![GitHub stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers)  
+- **[Trino (`trinodb/trino`)](https://github.com/trinodb/trino)** [![GitHub_Stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers)  
   High-concurrency distributed SQL query engine featuring 50+ federated connectors to query PostgreSQL, MySQL, MongoDB, Kafka, Iceberg, and Elasticsearch in place without prior ETL.
 
-- **[Debezium (`debezium/debezium`)](https://github.com/debezium/debezium)** [![GitHub stars](https://img.shields.io/github/stars/debezium/debezium?style=social&color=white)](https://github.com/debezium/debezium/stargazers)  
+- **[Debezium (`debezium/debezium`)](https://github.com/debezium/debezium)** [![GitHub_Stars](https://img.shields.io/github/stars/debezium/debezium?style=social&color=white)](https://github.com/debezium/debezium/stargazers)  
   Industry-standard open-source distributed platform for Change Data Capture (CDC)—streaming row-level database changes from PostgreSQL, MySQL, MongoDB, Oracle, SQL Server, and Db2 into Kafka, NATS, or Pulsar.
 
-- **[ElectricSQL (`electric-sql/electric`)](https://github.com/electric-sql/electric)** [![GitHub stars](https://img.shields.io/github/stars/electric-sql/electric?style=social&color=white)](https://github.com/electric-sql/electric/stargazers)  
+- **[ElectricSQL (`electric-sql/electric`)](https://github.com/electric-sql/electric)** [![GitHub_Stars](https://img.shields.io/github/stars/electric-sql/electric?style=social&color=white)](https://github.com/electric-sql/electric/stargazers)  
   Postgres sync engine that streams subsets of data over HTTP into local apps, edge caches, and reactive frontends with low-latency logical replication.
 
-- **[Apache SeaTunnel (`apache/seatunnel`)](https://github.com/apache/seatunnel)** [![GitHub stars](https://img.shields.io/github/stars/apache/seatunnel?style=social&color=white)](https://github.com/apache/seatunnel/stargazers)  
+- **[Apache SeaTunnel (`apache/seatunnel`)](https://github.com/apache/seatunnel)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/seatunnel?style=social&color=white)](https://github.com/apache/seatunnel/stargazers)  
   High-performance, distributed open-source data integration platform engineered for massive-scale batch and real-time CDC synchronization across 100+ databases, lakes, and message queues.
 
-- **[Redpanda Connect (`redpanda-data/connect`)](https://github.com/redpanda-data/connect)** [![GitHub stars](https://img.shields.io/github/stars/redpanda-data/connect?style=social&color=white)](https://github.com/redpanda-data/connect/stargazers)  
+- **[Redpanda Connect (`redpanda-data/connect`)](https://github.com/redpanda-data/connect)** [![GitHub_Stars](https://img.shields.io/github/stars/redpanda-data/connect?style=social&color=white)](https://github.com/redpanda-data/connect/stargazers)  
   Ultra-fast, single-binary open-source stream processor and connector hub written in Go (formerly Benthos) with stateless Bloblang mappings and native connectors for Kafka, S3, HTTP, gRPC, SQL, and NATS.
 
-- **[Steampipe (`turbot/steampipe`)](https://github.com/turbot/steampipe)** [![GitHub stars](https://img.shields.io/github/stars/turbot/steampipe?style=social&color=white)](https://github.com/turbot/steampipe/stargazers)  
+- **[Steampipe (`turbot/steampipe`)](https://github.com/turbot/steampipe)** [![GitHub_Stars](https://img.shields.io/github/stars/turbot/steampipe?style=social&color=white)](https://github.com/turbot/steampipe/stargazers)  
   Developer-loved open-source tool exposing 140+ cloud, SaaS, and security APIs (AWS, GitHub, Okta, Cloudflare, Jira) as live queryable PostgreSQL foreign tables.
 
-- **[CloudQuery (`cloudquery/cloudquery`)](https://github.com/cloudquery/cloudquery)** [![GitHub stars](https://img.shields.io/github/stars/cloudquery/cloudquery?style=social&color=white)](https://github.com/cloudquery/cloudquery/stargazers)  
+- **[CloudQuery (`cloudquery/cloudquery`)](https://github.com/cloudquery/cloudquery)** [![GitHub_Stars](https://img.shields.io/github/stars/cloudquery/cloudquery?style=social&color=white)](https://github.com/cloudquery/cloudquery/stargazers)  
   High-performance open-source ELT framework for extracting, transforming, and loading cloud infrastructure, SaaS, and security configurations into any database or data lake.
 
-- **[Apache Camel (`apache/camel`)](https://github.com/apache/camel)** [![GitHub stars](https://img.shields.io/github/stars/apache/camel?style=social&color=white)](https://github.com/apache/camel/stargazers)  
+- **[Apache Camel (`apache/camel`)](https://github.com/apache/camel)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/camel?style=social&color=white)](https://github.com/apache/camel/stargazers)  
   Versatile open-source enterprise integration framework implementing Enterprise Integration Patterns (EIP) across 300+ components (SAP, JMS, Kafka, JDBC, REST, AMQP, FTP) with Camel K and Kamelets.
 
-- **[Apache NiFi (`apache/nifi`)](https://github.com/apache/nifi)** [![GitHub stars](https://img.shields.io/github/stars/apache/nifi?style=social&color=white)](https://github.com/apache/nifi/stargazers)  
+- **[Apache NiFi (`apache/nifi`)](https://github.com/apache/nifi)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/nifi?style=social&color=white)](https://github.com/apache/nifi/stargazers)  
   Comprehensive open-source visual dataflow automation system providing hundreds of built-in processors for REST/HTTP, JDBC, Kafka, SFTP, MQTT, and IoT edge telemetry (`MiNiFi`).
 
-- **[dlt (`dlt-hub/dlt` - data load tool)](https://github.com/dlt-hub/dlt)** [![GitHub stars](https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white)](https://github.com/dlt-hub/dlt/stargazers)  
+- **[dlt (`dlt-hub/dlt` - data load tool)](https://github.com/dlt-hub/dlt)** [![GitHub_Stars](https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white)](https://github.com/dlt-hub/dlt/stargazers)  
   Modern, lightweight open-source Python library for building declarative, self-healing ELT data pipelines with automatic schema inference, state management, and incremental loading.
 
-- **[PeerDB (`PeerDB-io/peerdb`)](https://github.com/PeerDB-io/peerdb)** [![GitHub stars](https://img.shields.io/github/stars/PeerDB-io/peerdb?style=social&color=white)](https://github.com/PeerDB-io/peerdb/stargazers)  
+- **[PeerDB (`PeerDB-io/peerdb`)](https://github.com/PeerDB-io/peerdb)** [![GitHub_Stars](https://img.shields.io/github/stars/PeerDB-io/peerdb?style=social&color=white)](https://github.com/PeerDB-io/peerdb/stargazers)  
   Fast, open-source Postgres-native ETL & CDC tool optimized for streaming terabytes of data from PostgreSQL to ClickHouse, BigQuery, Snowflake, and Kafka.
 
-- **[Meltano (`meltano/meltano`)](https://github.com/meltano/meltano)** [![GitHub stars](https://img.shields.io/github/stars/meltano/meltano?style=social&color=white)](https://github.com/meltano/meltano/stargazers)  
+- **[Meltano (`meltano/meltano`)](https://github.com/meltano/meltano)** [![GitHub_Stars](https://img.shields.io/github/stars/meltano/meltano?style=social&color=white)](https://github.com/meltano/meltano/stargazers)  
   Open-source DataOps platform and CLI orchestrating the Singer ecosystem of 600+ open-source `tap-*` extractors and `target-*` loaders with Git-native configuration and `dbt` integration.
 
-- **[Apache Hop (`apache/hop`)](https://github.com/apache/hop)** [![GitHub stars](https://img.shields.io/github/stars/apache/hop?style=social&color=white)](https://github.com/apache/hop/stargazers)  
+- **[Apache Hop (`apache/hop`)](https://github.com/apache/hop)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/hop?style=social&color=white)](https://github.com/apache/hop/stargazers)  
   Visual, metadata-driven open-source data orchestration and data engineering platform (successor to Pentaho Kettle) with rich database, file, and cloud connectors.
 
-- **[Singer Specification & Open Taps (`singer-io/getting-started`)](https://github.com/singer-io/getting-started)** [![GitHub stars](https://img.shields.io/github/stars/singer-io/getting-started?style=social&color=white)](https://github.com/singer-io/getting-started/stargazers)  
+- **[Singer Specification & Open Taps (`singer-io/getting-started`)](https://github.com/singer-io/getting-started)** [![GitHub_Stars](https://img.shields.io/github/stars/singer-io/getting-started?style=social&color=white)](https://github.com/singer-io/getting-started/stargazers)  
   Foundational open-source JSON-based data exchange standard powering hundreds of community-maintained Python extractors (`tap-*`) and loaders (`target-*`).
 
-- **[sling (`slingdata-io/sling-cli`)](https://github.com/slingdata-io/sling-cli)** [![GitHub stars](https://img.shields.io/github/stars/slingdata-io/sling-cli?style=social&color=white)](https://github.com/slingdata-io/sling-cli/stargazers)  
+- **[sling (`slingdata-io/sling-cli`)](https://github.com/slingdata-io/sling-cli)** [![GitHub_Stars](https://img.shields.io/github/stars/slingdata-io/sling-cli?style=social&color=white)](https://github.com/slingdata-io/sling-cli/stargazers)  
   Fast, single-binary open-source data movement CLI written in Go for streaming data seamlessly between 30+ SQL databases and cloud storage formats.
 
-- **[Arrow Database Connectivity (`apache/arrow-adbc`)](https://github.com/apache/arrow-adbc)** [![GitHub stars](https://img.shields.io/github/stars/apache/arrow-adbc?style=social&color=white)](https://github.com/apache/arrow-adbc/stargazers)  
+- **[Arrow Database Connectivity (`apache/arrow-adbc`)](https://github.com/apache/arrow-adbc)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/arrow-adbc?style=social&color=white)](https://github.com/apache/arrow-adbc/stargazers)  
   Next-generation open-source columnar database connectivity standard (successor to row-oriented JDBC/ODBC) delivering zero-copy Apache Arrow data transfers from Postgres, DuckDB, Flight SQL, and Snowflake.
 
-- **[Conduit (`conduitio/conduit`)](https://github.com/conduitio/conduit)** [![GitHub stars](https://img.shields.io/github/stars/conduitio/conduit?style=social&color=white)](https://github.com/conduitio/conduit/stargazers)  
+- **[Conduit (`conduitio/conduit`)](https://github.com/conduitio/conduit)** [![GitHub_Stars](https://img.shields.io/github/stars/conduitio/conduit?style=social&color=white)](https://github.com/conduitio/conduit/stargazers)  
   Lightweight, Go-based real-time data integration and CDC engine designed for low-latency streaming between databases, message brokers, and object storage.
 
 ---
